@@ -1,5 +1,5 @@
 constant: CONNECTION_NAME {
-  value: "cortex"
+  value: "default_bigquery_connection"
   export: override_required
 }
 
